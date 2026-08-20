@@ -1,6 +1,6 @@
-# NUS Coursework Skills
+# NUS-coursework-skills
 
-Reusable Codex skills for NUS coursework workflows.
+Reusable Codex skills for NUS coursework workflows, designed for MSc students for Computer Engineering Programme.
 
 ## Skills
 
