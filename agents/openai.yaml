@@ -1,0 +1,4 @@
+interface:
+  display_name: "NUS Computer Engineering Coursework"
+  short_description: "Organize NUS CE notes, coursework, reports, and exam sheets"
+  default_prompt: "Use $nus-computer-engineering-coursework to organize this NUS Computer Engineering course material."
