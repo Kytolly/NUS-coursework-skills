@@ -10,4 +10,4 @@ The template repositories under `D:\AAA-xqy\NUS\template` are treated as read-on
 
 ## Install
 
-Install the skill from this repository with Codex's skill installer, using the path `nus-computer-engineering-coursework`.
+Install the skill via Codex's skill installer, using `$skill-installer https://github.com/Kytolly/NUS-coursework-skills.git`.
